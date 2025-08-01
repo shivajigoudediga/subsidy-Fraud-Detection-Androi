@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+joblib
+scikit-learn
+# Optional if you use image preprocessing:
+# scikit-image
+# numpy
